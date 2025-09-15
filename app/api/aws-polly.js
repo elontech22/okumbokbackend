@@ -16,8 +16,8 @@ export default async function handler(req, res) {
         // Load credentials from environment variables
         const polly = new AWS.Polly({
             region: process.env.AWS_REGION || "us-east-1",
-            accessKeyId: process.env.AWS_ACCESS_KEY_ID,
-            secretAccessKey: process.env.AWS_SECRET_ACCESS_KEY,
+            accessKeyId: process.env.MY_AWS_ACCESS_KEY,
+            secretAccessKey: process.env.MY_AWS_SECRET_KEY,
         });
 
         const params = {
